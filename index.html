@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UNITECH Construction</title>
+
+  <style>
+    :root {
+      --primary: #ff9800;
+      --dark: #1f1f1f;
+      --light: #f5f5f5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--dark);
+      color: #fff;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: var(--primary);
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    /* Slideshow */
+    .slideshow {
+      position: relative;
+      height: 80vh;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .slide.active {
+      opacity: 1;
+    }
+
+    .slide-content {
+      position: absolute;
+      bottom: 20%;
+      left: 10%;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 30px;
+      color: white;
+      max-width: 500px;
+    }
+
+    .slide-content h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: var(--primary);
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 36px;
+      color: var(--dark);
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .service-box {
+      background: #fff;
+      padding: 30px;
+      border-left: 5px solid var(--primary);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Blog */
+    .blog-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .blog-post {
+      background: #fff;
+      padding: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .blog-post h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+    }
+    
+.contact-box {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-top: 6px solid var(--primary);
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+.contact-box button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-box button:hover {
+  background: #e68900;
+}
+
+#formStatus {
+  margin-top: 15px;
+  font-weight: bold;
+}
+.map-btn {
+  background: #ff9800;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.map-btn:hover {
+  background: #e68900;
+}
+
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1> 🚧 UNITECH 🚧</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Slideshow -->
+<div class="slideshow">
+  <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e');">
+    <div class="slide-content">
+      <h2>Building the Future</h2>
+      <p>Professional construction solutions you can trust.</p>
+    </div>
+  </div>
+
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1590650153855-d9e808231d41');">
+    <div class="slide-content">
+      <h2>Quality & Innovation</h2>
+      <p>Modern engineering with lasting results.</p>
+    </div>
+  </div>
+
+  <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5');">
+    <div class="slide-content">
+      <h2>Trusted Experts</h2>
+      <p>Decades of experience in construction excellence.</p>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about">
+  <div class="section-title">
+    <h2>🛑About UNITECH 🛑</h2>
+  </div>
+  <p><font size="5">
+    👷‍♀️ UNITECH is a forward-thinking construction company specializing in high-quality residential, commercial, and industrial developments. We are committed to delivering innovative, safe, and cost-effective building solutions that meet the highest industry standards. Through expert project management, skilled craftsmanship, and modern construction practices, we turn concepts into durable, future-ready structures. We are located in Adams Mission , we build with precision and to scale , expect only the best from Unitech constraction. 👷‍♀️
+  </p></font>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="section-title">
+    <h2>⚒️ Our Services ⚒️</h2>
+  </div>
+  <div class="services">
+    <div class="service-box">
+      <h3>Residential Construction</h3>
+      <p><font size="4">Modern homes built with precision and care.</font></p>
+    </div>
+    <div class="service-box">
+      <h3>Commercial Projects</h3>
+      <p><font size="4">Offices and business infrastructure.</font></p>
+    </div>
+    <div class="service-box">
+      <h3>Renovations</h3>
+      <p><font size="4">Transforming spaces with smart solutions.</font></p>
+    </div>
+  </div>
+</section>
+
+<!-- Blog -->
+<section id="blog">
+  <div class="section-title">
+    <h2>Latest Blog</h2>
+  </div>
+  <div class="blog-container">
+    <div class="blog-post">
+      <h3>Top Construction Trends in 2026</h3>
+      <p><strong>Posted on:</strong> January 2026</p>
+      <p><font size="4">
+        The construction industry is rapidly evolving with smart buildings,
+        sustainable materials, and digital project management tools.
+        UNITECH stays ahead by embracing innovation and green construction.</font>
+      </p>
+      <br/>
+      
+       <p><strong>Posted on:</strong> January 2026</p>
+      <p><font size="4">
+      AI and Data-Driven Project Management
+
+Artificial intelligence is revolutionizing planning, scheduling, risk prediction, and cost estimation — enabling faster decisions, fewer delays, and lower risk. AI tools are now embedded throughout project lifecycles, from safety monitoring to predictive maintenance and dynamic scheduling.
+      </font></p>
+      <br/>
+       <p><strong>Posted on:</strong> January 2026</p>
+      <p>
+        3D Printing & Advanced Fabrication
+<font size="4">
+3D printing is moving beyond prototypes into real project delivery — entire structures and modules are now printed with faster timelines and reduced material waste. This trend helps lower costs and expands design possibilities.
+</font></p>
+<br/>
+<p><strong>Posted on:</strong> January 2026</p>
+      <p>
+      Robotics & Autonomous Equipment
+<font size="4">
+Robotics — from bricklaying machines to autonomous excavators — is tackling labor shortages, increasing productivity, and improving safety. Drones are also essential for surveying, monitoring, and inspection.
+</font></p>
+
+    </div>
+  </div>
+  
+<br/>
+<br/>
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact Us</h2>
+  </div>
+
+  <div class="contact-box">
+    <form id="whatsappForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="subject" placeholder="Subject">
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+<br/>
+<br/>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3462.3722271704896!2d30.97170277596686!3d-29.795788919791132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef7013a46a24cef%3A0xa03382f1427e6c18!2s115%20Amlock%20Dr%2C%20Parlock%2C%20Newlands%20West%2C%204037!5e0!3m2!1sen!2sza!4v1769112135010!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+
+</section>
+
+<footer id="footer">
+  <p>© 2026 UNITECH Construction | Built with strength & innovation | created by: YS WEB DEVELOPMENT  </p>
+</footer>
+
+<script>
+  let slides = document.querySelectorAll(".slide");
+  let index = 0;
+
+  function showSlide() {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
+    index = (index + 1) % slides.length;
+  }
+
+  setInterval(showSlide, 4000);
+  
+ 
+  document.getElementById("whatsappForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const subject = document.getElementById("subject").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const phoneNumber = "27739005379"; // ← REPLACE with your WhatsApp number
+
+    const text =
+      `UNITECH Website Enquiry%0A%0A` +
+      `Name: ${name}%0A` +
+      `Email: ${email}%0A` +
+      `Subject: ${subject}%0A` +
+      `Message: ${message}`;
+
+    const whatsappURL = `https://wa.me/${phoneNumber}?text=${text}`;
+
+    window.open(whatsappURL, "_blank");
+  });
+
+
+</script>
+
+
+
+</body>
+</html>
